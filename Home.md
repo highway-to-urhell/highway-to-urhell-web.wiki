@@ -1,4 +1,4 @@
-Welcome to the highway-to-urhell-web wiki!
+
 # Installation
 
 ## Compile and Deploy
