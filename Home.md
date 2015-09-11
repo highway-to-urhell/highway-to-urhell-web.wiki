@@ -5,7 +5,7 @@
 
 1. Clone the repository https://github.com/highway-to-urhell/highway-to-urhell-web.git
 2. cd highway-to-urhell-web
-3. mvn clean package : generate in target the war
+3. mvn clean package. Maven generate in target the war
 4. Deploy the war on your favorite appServer OR launch the application via the command 'mvn'. (the server start on port 8090)
 5. Access the application via the url http://localhost:8090/core/app.html
 
@@ -32,13 +32,15 @@ typeAppz=JAVA
 ## launch the application
 
 ### HomePage
-<pic1.png>
+![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
+
 No data
 When you launch the agent an application display in H2H-Web.
-<pic2.png>
+
+![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic2.png)
 
 Go to Apps
-<pi3.png>
+![apps](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic3.png)
 
 App : launch "your App".
 Paths : find all paths in your application.
@@ -47,17 +49,17 @@ Details monitoring : Display in datable ALL the metrics.
 Details path : Historic Path
 
 ### Paths
-<pic4.png>
+![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic4.png)
 
 Find All Path : display all path
 Launch analysis : agent h2h modify the code for integrate a counter in which entry point.
 
-<pic5.png>
+![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic5.png)
 
 ### Monitoring
 
 Example of "Live Monitoring entry point"
-<pic6.png>
+![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic6.jpg)
 
 # Settings
 
