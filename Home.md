@@ -6,6 +6,9 @@
 3. Unzip h2hell-web-1.0.4.zip
 4. cd h2hell-web-1.0.4/apache-tomcat/bin
 5. launch sh startup.sh (or startup.bat)
+6. http://localhost:8080/h2hell-web
+
+**In configuration of agent h2h, the parameter 'urlh2hweb' will be : urlh2hweb=http://localhost:8080/h2hell-web/api/ThunderEntry**
 
 # Use Application
 
