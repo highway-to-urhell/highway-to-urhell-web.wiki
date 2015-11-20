@@ -10,7 +10,7 @@
 # Use Application
 
 ### HomePage
-![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
+![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/app.png)
 
 No data
 When you launch the agent an application display in H2H-Web.
