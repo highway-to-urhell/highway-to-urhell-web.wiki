@@ -8,7 +8,7 @@
 5. launch sh startup.sh (or startup.bat)
 6. http://localhost:8080/h2hell-web
 
-**In configuration of agent h2h, the parameter 'urlh2hweb' will be : urlh2hweb=http://localhost:8080/h2hell-web/api/ThunderEntry**
+**In configuration of agent h2h, the parameter 'urlh2hweb' will be : urlh2hweb=http://myip:8080/h2hell-web/api/ThunderEntry**
 
 # Use Application
 
