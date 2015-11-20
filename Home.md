@@ -2,7 +2,7 @@
 # Installation 
 
 1. Download jdk8 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-2. Download package <h2hell-web-1.0.4.zip>
+2. Download package https://drive.google.com/file/d/0B1F9bAM6HDozcjN3d1hFQUdHdFE/edit?pli=1 (click on download)
 3. Unzip h2hell-web-1.0.4.zip
 4. cd h2hell-web-1.0.4/apache-tomcat/bin
 5. launch sh startup.sh (or startup.bat)
