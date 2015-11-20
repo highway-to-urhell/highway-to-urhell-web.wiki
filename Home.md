@@ -21,7 +21,9 @@ Go to Visualisation
 ![apps](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/vizualisation.png)
 
 App : launch "your App".
+
 Paths : find all paths in your application.
+
 Details path : Historic Path
 
 ### Paths
