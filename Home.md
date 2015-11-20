@@ -12,25 +12,25 @@
 ### HomePage
 ![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
 
-No data
-When you launch the agent an application display in H2H-Web.
+No data when you launch the agent an application display in H2H-Web.
 
 ![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/app.png)
 
 Go to Visualisation
 ![apps](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/vizualisation.png)
 
-App : launch "your App".
+**App** : launch "your App".
 
-Paths : find all paths in your application.
+**Paths** : find all paths in your application.
 
-Details path : Historic Path
+**Details path** : Historic Path
 
 ### Paths
 ![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path1.png)
 
-Find All Path : display all path
-Launch analysis : agent h2h modify the code for integrate a counter in which entry point.
+**Find All Path** : display all path
+
+**Launch analysis** : agent h2h modify the code for integrate a counter in which entry point.
 
 The screen Launch analysis configure tracking for each endpoint
 ![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path2.png)
@@ -42,8 +42,8 @@ For details go to 'Details path' :
 
 ### Monitoring
 
-Monitoring : Display the metrics performance. Response Time of all entry point.
-Details monitoring : Display in datable ALL the metrics.
+**Monitoring** : Display the metrics performance. Response Time of all entry point.
+**Details monitoring** : Display in datable ALL the metrics.
 
 Example of "Live Monitoring entry point"
 ![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/perf1.jpg)
