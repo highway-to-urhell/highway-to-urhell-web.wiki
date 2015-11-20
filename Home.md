@@ -1,5 +1,58 @@
 
-# Installation
+# Installation 
+
+1. Download jdk8 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+2. Download package <h2hell-web-1.0.4.zip>
+3. Unzip h2hell-web-1.0.4.zip
+4. cd h2hell-web-1.0.4/apache-tomcat/bin
+5. launch sh startup.sh (or startup.bat)
+
+# Use Application
+
+### HomePage
+![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
+
+No data
+When you launch the agent an application display in H2H-Web.
+
+![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/app.png)
+
+Go to Visualisation
+![apps](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/vizualisation.png)
+
+App : launch "your App".
+Paths : find all paths in your application.
+Details path : Historic Path
+
+### Paths
+![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path1.png)
+
+Find All Path : display all path
+Launch analysis : agent h2h modify the code for integrate a counter in which entry point.
+
+The screen Launch analysis configure tracking for each endpoint
+![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path2.png)
+
+After configuring the tracking, you can navigate in your application and in the screen Paths you can see the activity of each end point.
+
+For details go to 'Details path' : 
+![detailspaths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path3.png)
+
+### Monitoring
+
+Monitoring : Display the metrics performance. Response Time of all entry point.
+Details monitoring : Display in datable ALL the metrics.
+
+Example of "Live Monitoring entry point"
+![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/perf1.jpg)
+
+# Settings
+
+You can manage the list of applications.
+![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/settings.jpg)
+
+
+# Installation from source
 
 ## Compile and Deploy
 
@@ -18,49 +71,3 @@ You can custom the log with the files logback.xml
 ## Hibernate
 We use Hibernate on the project, the configuration file is hibernate.properties. Be careful by default is hibernate.hbm2ddl.auto=update  
 
-# Use the application
-
-## configuration Agent
-Change the properties into config.properties
-`
-time=REMOTE 
-outputSystem=REMOTE
-urlh2hweb=http://localhost:8090/core/api/ThunderEntry (url oh H2HWeb)
-urlapplication=url of your application, example http://myapp:port/spring
-typeAppz=JAVA
-`
-## launch the application
-
-### HomePage
-![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
-
-No data
-When you launch the agent an application display in H2H-Web.
-
-![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic2.png)
-
-Go to Apps
-![apps](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic3.png)
-
-App : launch "your App".
-Paths : find all paths in your application.
-Monitoring : Display the metrics performance. Response Time of all entry point.
-Details monitoring : Display in datable ALL the metrics.
-Details path : Historic Path
-
-### Paths
-![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic4.png)
-
-Find All Path : display all path
-Launch analysis : agent h2h modify the code for integrate a counter in which entry point.
-
-![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic5.png)
-
-### Monitoring
-
-Example of "Live Monitoring entry point"
-![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic6.jpg)
-
-# Settings
-
-You can manage the list of applications.
