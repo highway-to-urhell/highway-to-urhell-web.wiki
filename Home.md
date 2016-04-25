@@ -15,7 +15,7 @@
 ### HomePage
 ![homepage](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/pic1.png)
 
-No data when you launch the agent an application display in H2H-Web.
+At first boot you should see no data when you launch the agent an application display in H2H-Web.
 
 ![](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/app.png)
 
@@ -33,19 +33,19 @@ Go to Visualisation
 
 **Find All Path** : display all path
 
-**Launch analysis** : agent h2h modify the code for integrate a counter in which entry point.
+**Launch analysis** : ask h2h agent to modify your application code to track coverage on entrypoint (basically a we setup a counter for each entry point, if you call this endpoint during your functional/penetration tests, you should see a value greater that 1).
 
 The screen Launch analysis configure tracking for each endpoint
 ![paths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path2.png)
 
-After configuring the tracking, you can navigate in your application and in the screen Paths you can see the activity of each end point.
+After configuring tracking, you can navigate in your application and in the screen Paths you can see the activity of each end point.
 
 For details go to 'Details path' : 
 ![detailspaths](https://github.com/highway-to-urhell/highway-to-urhell-web/blob/master/h2h-example/doc/img/path3.png)
 
 ### Monitoring
 
-**Monitoring** : Display the metrics performance. Response Time of all entry point.
+**Monitoring** : Display performance metrics. Response Time of all entry point.
 **Details monitoring** : Display in datable ALL the metrics.
 
 Example of "Live Monitoring entry point"
@@ -68,10 +68,10 @@ You can manage the list of applications.
 5. Access the application via the url http://localhost:8090/core/app.html
 
 ## Custom the database
-By default the base in h2, you can change the database with modification the file h2h.properties.
+By default the database is h2, you can change the database by updating h2h.properties file.
 
 ## Logs
-You can custom the log with the files logback.xml
+You can customize logs with logback.xml file.
 
 ## Hibernate
 We use Hibernate on the project, the configuration file is hibernate.properties. Be careful by default is hibernate.hbm2ddl.auto=update  
